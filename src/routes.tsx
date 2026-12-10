@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 import HomePage from "./pages/HomePage";
 import AboutPage from "./pages/AboutPage";
 import ContactPage from "./pages/ContactPage";
+import DemoPage from "./pages/DemoPage";
 import TermsPage from "./pages/TermsPage";
 import PrivacyPage from "./pages/PrivacyPage";
 import AccountDeletionPage from "./pages/AccountDeletionPage";
@@ -403,6 +404,17 @@ const PAGES: AppRoute[] = [
       path: "/about",
     },
     sitemap: { priority: 0.6, changefreq: "monthly" },
+  },
+  {
+    path: "/demo",
+    element: <DemoPage />,
+    meta: {
+      title: "Pyker Product Demo: See the App in One Minute",
+      description:
+        "Watch a one-minute walkthrough of Pyker: sell crypto for naira, get a virtual dollar card and pay bills with cashback.",
+      path: "/demo",
+    },
+    sitemap: { priority: 0.5, changefreq: "monthly" },
   },
   {
     path: "/contact",
