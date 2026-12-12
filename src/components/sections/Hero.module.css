@@ -140,6 +140,23 @@
   animation: rise 0.8s 0.08s var(--ease-out) both;
 }
 
+/* Mobile-only line break and short subtitle */
+.mBreak,
+.subShort {
+  display: none;
+}
+
+.subShort strong,
+.subShort mark {
+  color: var(--color-dark);
+  font-weight: 600;
+}
+
+.subShort mark {
+  padding: 0 0.12em;
+  background: linear-gradient(var(--color-lime), var(--color-lime)) no-repeat 0 85% / 100% 0.5em;
+}
+
 .ctaRow {
   margin-top: 32px;
   display: flex;
@@ -769,6 +786,32 @@
 }
 
 @media (max-width: 640px) {
+  .title {
+    font-size: clamp(34px, 10.3vw, 52px);
+    letter-spacing: -0.035em;
+    word-spacing: 0.06em;
+    line-height: 1.06;
+  }
+
+  .mBreak {
+    display: inline;
+  }
+
+  .subLong {
+    display: none;
+  }
+
+  .subShort {
+    display: inline;
+  }
+
+  .subtitle {
+    margin-top: 18px;
+    max-width: 340px;
+    font-size: 18px;
+    line-height: 1.55;
+  }
+
   .trust {
     gap: 8px 16px;
     font-size: 13px;

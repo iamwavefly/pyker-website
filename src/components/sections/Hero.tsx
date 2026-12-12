@@ -288,8 +288,10 @@ export default function Hero() {
         <Container>
           <div className={styles.copy}>
             <h1 className={styles.title}>
-              Sell crypto for{" "}
+              Sell crypto{" "}
+              <br className={styles.mBreak} />
               <span className={styles.keep}>
+                for{" "}
                 <span className={`${styles.sticker} ${styles.naira}`} aria-hidden="true">
                   ₦
                 </span>
@@ -310,8 +312,14 @@ export default function Hero() {
               </span>
             </h1>
             <p className={styles.subtitle}>
-              Instant sell, no P2P, no waiting for a buyer. Get paid in minutes, pay Netflix, Apple and co
-              with a virtual dollar card, and buy airtime, data and light with cashback.
+              <span className={styles.subLong}>
+                Instant sell, no P2P, no waiting for a buyer. Get paid in minutes, pay Netflix, Apple and co
+                with a virtual dollar card, and buy airtime, data and light with cashback.
+              </span>
+              <span className={styles.subShort}>
+                <mark>Paid in minutes</mark>, with no P2P and no waiting for a buyer. Spend with a{" "}
+                <strong>dollar card</strong> and get <strong>cashback</strong> on bills.
+              </span>
             </p>
             <div className={styles.ctaRow}>
               <GetAppButton variant="lime" size="lg" icon={<CaretRightIcon width={13} height={13} />} className={styles.iconEnd}>
