@@ -184,6 +184,7 @@ export const networkPrefixes: Post = {
         "**On Android:** go to Settings, then About phone, then SIM status. The exact menu names vary by phone.",
         "**From the SIM pack:** your number and network are printed on the card the SIM came in.",
         "**From a friend:** call or flash someone. Your number shows on their screen.",
+        "**Balance and data codes:** see the [USSD codes that work on every network](/blog/ussd-codes-mtn-airtel-glo-9mobile).",
       ],
     },
     { type: "h2", text: "Before you buy airtime or data for someone" },

@@ -12,12 +12,14 @@ import { fundCardWithCrypto } from "./fund-dollar-card-with-crypto";
 import { sellDogecoin } from "./sell-dogecoin-in-nigeria";
 import { networkPrefixes } from "./network-number-prefixes";
 import { tariffBands } from "./electricity-tariff-bands";
+import { ussdCodes } from "./ussd-codes-all-networks";
+import { fixE16 } from "./fix-e16-gotv-dstv";
 
 export type { Block, Post, PostTag };
 
 // To publish a post, write it in its own file and add it here. Its page,
 // blog listing, related links and sitemap entry are generated from this list.
-export const POSTS: Post[] = [sellUsdt, payForChatgpt, usdtNetworks, bitcoinToNaira, virtualCardGuide, avoidScams, payBillsOnline, loadElectricityToken, prepaidVsPostpaid, fundCardWithCrypto, sellDogecoin, networkPrefixes, tariffBands].sort(
+export const POSTS: Post[] = [sellUsdt, payForChatgpt, usdtNetworks, bitcoinToNaira, virtualCardGuide, avoidScams, payBillsOnline, loadElectricityToken, prepaidVsPostpaid, fundCardWithCrypto, sellDogecoin, networkPrefixes, tariffBands, ussdCodes, fixE16].sort(
   (a, b) => b.published.localeCompare(a.published),
 );
 
