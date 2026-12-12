@@ -7,7 +7,7 @@ import styles from "./Blog.module.css";
 export default function PostCard({ post }: { post: Post }) {
   return (
     <Link to={postPath(post)} className={styles.card}>
-      <PostCover cover={post.cover} className={styles.cardCover} />
+      <PostCover cover={post.cover} photo={post.photo} className={styles.cardCover} />
       <span className={styles.cardBody}>
         <span className={styles.category}>{post.category}</span>
         <span className={styles.cardTitle}>{post.title}</span>

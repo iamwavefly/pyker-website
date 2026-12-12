@@ -16,6 +16,7 @@ export const fixE16: Post = {
   published: "2026-12-12",
   updated: "2026-12-12",
   cover: { kind: "art", src: "/art/bills.webp" },
+  photo: "tv",
   body: [
     {
       type: "answer",

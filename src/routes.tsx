@@ -54,25 +54,6 @@ export type AppRoute = {
 
 const home = { name: "Home", path: "/" };
 
-/** Each guide's share photo shows its topic. */
-const POST_PHOTOS: Record<string, SharePhoto> = {
-  "how-to-avoid-crypto-scams-in-nigeria": "worried",
-  "how-to-convert-bitcoin-to-naira": "bitcoin",
-  "electricity-tariff-bands-nigeria-explained": "bulb",
-  "fund-virtual-dollar-card-with-crypto": "card",
-  "fix-e16-error-gotv-dstv": "tv",
-  "how-to-pay-for-chatgpt-plus-in-nigeria": "online",
-  "how-to-load-electricity-token-on-prepaid-meter": "meter",
-  "how-to-pay-bills-online-in-nigeria": "lagos",
-  "mtn-airtel-glo-9mobile-number-prefixes": "phone",
-  "how-to-sell-usdt-for-naira-in-nigeria": "stablecoin",
-  "how-to-sell-dogecoin-in-nigeria": "dogecoin",
-  "prepaid-vs-postpaid-meter-nigeria": "meter",
-  "virtual-dollar-cards-in-nigeria-explained": "card",
-  "ussd-codes-mtn-airtel-glo-9mobile": "sofa",
-  "usdt-networks-trc20-vs-erc20-vs-bep20": "stablecoin",
-};
-
 const SERVICE_PHOTOS: Record<ServiceCategory, SharePhoto> = {
   streaming: "tv",
   gaming: "tv",
@@ -385,7 +366,7 @@ const PAGES: AppRoute[] = [
         eyebrow: post.category,
         title: post.title,
         visual: postShareVisual(post),
-        photo: POST_PHOTOS[post.slug],
+        photo: post.photo,
         plain: post.cover.kind === "art",
       },
     }),

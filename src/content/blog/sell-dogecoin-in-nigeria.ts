@@ -13,6 +13,7 @@ export const sellDogecoin: Post = {
   published: "2026-11-11",
   updated: "2026-11-11",
   cover: { kind: "coins", ids: ["dogecoin"], tone: "peach" },
+  photo: "dogecoin",
   body: [
     {
       type: "answer",

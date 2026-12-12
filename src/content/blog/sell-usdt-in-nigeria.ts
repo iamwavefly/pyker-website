@@ -13,6 +13,7 @@ export const sellUsdt: Post = {
   published: "2026-10-18",
   updated: "2026-10-31",
   cover: { kind: "coins", ids: ["tether"], tone: "lime" },
+  photo: "stablecoin",
   body: [
     {
       type: "p",

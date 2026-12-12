@@ -13,6 +13,7 @@ export const loadElectricityToken: Post = {
   published: "2026-11-11",
   updated: "2026-12-12",
   cover: { kind: "art", src: "/art/bills.webp" },
+  photo: "meter",
   body: [
     {
       type: "answer",

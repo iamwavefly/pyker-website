@@ -16,6 +16,7 @@ export const ussdCodes: Post = {
   published: "2026-12-12",
   updated: "2026-12-12",
   cover: { kind: "art", src: "/art/bills.webp" },
+  photo: "sofa",
   body: [
     {
       type: "answer",

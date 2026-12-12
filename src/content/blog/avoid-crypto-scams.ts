@@ -13,6 +13,7 @@ export const avoidScams: Post = {
   published: "2026-10-18",
   updated: "2026-11-10",
   cover: { kind: "shield", tone: "lilac" },
+  photo: "worried",
   body: [
     {
       type: "p",

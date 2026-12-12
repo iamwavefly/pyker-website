@@ -13,6 +13,7 @@ export const bitcoinToNaira: Post = {
   published: "2026-10-18",
   updated: "2026-10-31",
   cover: { kind: "coins", ids: ["bitcoin"], tone: "ink" },
+  photo: "bitcoin",
   body: [
     {
       type: "p",

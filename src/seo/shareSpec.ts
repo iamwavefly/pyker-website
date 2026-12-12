@@ -12,7 +12,7 @@ export type ShareVisual =
 /** Topic photos in scripts/share/photos (sources in SOURCES.md). */
 export const SHARE_PHOTOS = [
   "bitcoin", "ethereum", "dogecoin", "crypto", "stablecoin", "calculator", "card", "online",
-  "meter", "bulb", "tv", "phone", "lagos", "worried", "sofa",
+  "meter", "meters", "bulb", "tv", "phone", "lagos", "worried", "sofa",
 ] as const;
 export type SharePhoto = (typeof SHARE_PHOTOS)[number];
 

@@ -13,6 +13,7 @@ export const payForChatgpt: Post = {
   published: "2026-10-18",
   updated: "2026-10-31",
   cover: { kind: "card", color: "pink", network: "visa", tone: "lilac" },
+  photo: "online",
   body: [
     {
       type: "p",

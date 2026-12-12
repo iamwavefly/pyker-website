@@ -68,6 +68,48 @@
   transform: rotate(-8deg);
 }
 
+/* Photo covers: the element sits on the left, over the fade. */
+.photoCover {
+  justify-content: flex-start;
+  padding-left: 7%;
+  background: var(--color-ink);
+}
+
+.coverPhoto {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.coverFade {
+  position: absolute;
+  inset: 0;
+}
+
+.fadeInk {
+  background: linear-gradient(90deg, rgba(18, 14, 43, 0.92) 0%, rgba(18, 14, 43, 0.6) 30%, rgba(18, 14, 43, 0) 62%);
+}
+
+.fadeIndigo {
+  background: linear-gradient(90deg, rgba(90, 61, 245, 0.92) 0%, rgba(90, 61, 245, 0.55) 32%, rgba(90, 61, 245, 0) 64%);
+}
+
+.photoCover > :not(.coverPhoto):not(.coverFade) {
+  position: relative;
+}
+
+.photoCover .coverCard {
+  width: 46%;
+  transform: rotate(-7deg);
+}
+
+.photoCover .coverIcon {
+  width: 76px;
+  height: 76px;
+}
+
 .coverCoins {
   display: flex;
 }

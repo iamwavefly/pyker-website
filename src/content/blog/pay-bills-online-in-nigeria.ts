@@ -17,6 +17,7 @@ export const payBillsOnline: Post = {
   published: "2026-11-10",
   updated: "2026-11-11",
   cover: { kind: "art", src: "/art/bills.webp" },
+  photo: "lagos",
   body: [
     {
       type: "answer",

@@ -20,3 +20,4 @@ required; don't imply the people shown endorse Pyker). https://www.pexels.com/li
 | lagos.jpg | https://www.pexels.com/photo/30675544/ |
 | worried.jpg | https://www.pexels.com/photo/5699851/ |
 | sofa.jpg | https://www.pexels.com/photo/17792262/ |
+| meters.jpg | https://www.pexels.com/photo/12274476/ |

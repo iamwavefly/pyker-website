@@ -17,6 +17,7 @@ export const fundCardWithCrypto: Post = {
   published: "2026-11-11",
   updated: "2026-11-11",
   cover: { kind: "card", color: "black", network: "mastercard", tone: "lime" },
+  photo: "crypto",
   body: [
     {
       type: "answer",

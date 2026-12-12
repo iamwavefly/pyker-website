@@ -13,6 +13,7 @@ export const usdtNetworks: Post = {
   published: "2026-10-18",
   updated: "2026-10-18",
   cover: { kind: "coins", ids: ["tether", "ethereum", "solana"], tone: "peach" },
+  photo: "crypto",
   body: [
     {
       type: "p",

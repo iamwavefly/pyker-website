@@ -13,6 +13,7 @@ export const prepaidVsPostpaid: Post = {
   published: "2026-11-11",
   updated: "2026-11-11",
   cover: { kind: "art", src: "/art/bills.webp" },
+  photo: "meters",
   body: [
     {
       type: "answer",

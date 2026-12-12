@@ -13,6 +13,7 @@ export const virtualCardGuide: Post = {
   published: "2026-10-18",
   updated: "2026-10-31",
   cover: { kind: "art", src: "/art/cards.webp" },
+  photo: "card",
   body: [
     {
       type: "p",

@@ -1,3 +1,4 @@
+import type { SharePhoto } from "../../seo/shareSpec";
 import type { FaqItem } from "../../seo/meta";
 import type { CardColor, CardNetwork } from "../../data/cards";
 
@@ -51,6 +52,8 @@ export type Post = {
   published: string;
   updated: string;
   cover: PostCover;
+  /** The topic photo on the post's card and share image (public/blog-photos). */
+  photo: SharePhoto;
   body: Block[];
   faq: FaqItem[];
 };
