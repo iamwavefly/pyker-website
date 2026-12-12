@@ -797,6 +797,20 @@
     display: inline;
   }
 
+  /* Colour on mobile: purple naira, dollars on a lime marker */
+  .nairaWord {
+    color: var(--color-primary);
+  }
+
+  .scribbled {
+    padding: 0 0.06em;
+    background: linear-gradient(var(--color-lime), var(--color-lime)) no-repeat 0 80% / 100% 0.42em;
+  }
+
+  .scribbled svg {
+    display: none;
+  }
+
   .subLong {
     display: none;
   }

@@ -295,7 +295,7 @@ export default function Hero() {
                 <span className={`${styles.sticker} ${styles.naira}`} aria-hidden="true">
                   ₦
                 </span>
-                naira,
+                <span className={styles.nairaWord}>naira,</span>
               </span>
               <br />
               spend in{" "}
