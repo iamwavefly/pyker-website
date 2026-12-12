@@ -13,7 +13,7 @@ export const networkPrefixes: Post = {
   category: "Bills",
   tags: ["bills"],
   published: "2026-11-11",
-  updated: "2026-11-11",
+  updated: "2026-12-12",
   cover: { kind: "art", src: "/art/bills.webp" },
   body: [
     {
@@ -49,10 +49,67 @@ export const networkPrefixes: Post = {
       type: "p",
       text: "Notice the pattern? Each network got a few prefixes in the 080 range when mobile phones arrived in the early 2000s, then more in the 070, 081 and 090 ranges as they ran out of numbers. That's why the newest lines often start with 09.",
     },
+    { type: "h2", text: "Look up any prefix: which network is it?" },
+    {
+      type: "p",
+      text: "Searching for a number like **07017**, **07039** or **09016**? Only the first four digits decide the network, so 07017 is an Airtel number (0701), 07039 is MTN (0703) and 09016 is Airtel (0901). MTN's **07025** and **07026** are the only five-digit exceptions. Find the first four digits in the list below.",
+    },
+    {
+      type: "table",
+      head: ["Prefix", "Network", "Also covers"],
+      rows: [
+        ["0701", "Airtel", "07010 to 07019, +234 701"],
+        ["07025", "MTN", "+234 7025"],
+        ["07026", "MTN", "+234 7026"],
+        ["0703", "MTN", "07030 to 07039, +234 703"],
+        ["0704", "MTN", "07040 to 07049, +234 704"],
+        ["0705", "Glo", "07050 to 07059, +234 705"],
+        ["0706", "MTN", "07060 to 07069, +234 706"],
+        ["0708", "Airtel", "07080 to 07089, +234 708"],
+        ["0802", "Airtel", "08020 to 08029, +234 802"],
+        ["0803", "MTN", "08030 to 08039, +234 803"],
+        ["0805", "Glo", "08050 to 08059, +234 805"],
+        ["0806", "MTN", "08060 to 08069, +234 806"],
+        ["0807", "Glo", "08070 to 08079, +234 807"],
+        ["0808", "Airtel", "08080 to 08089, +234 808"],
+        ["0809", "9mobile", "08090 to 08099, +234 809"],
+        ["0810", "MTN", "08100 to 08109, +234 810"],
+        ["0811", "Glo", "08110 to 08119, +234 811"],
+        ["0812", "Airtel", "08120 to 08129, +234 812"],
+        ["0813", "MTN", "08130 to 08139, +234 813"],
+        ["0814", "MTN", "08140 to 08149, +234 814"],
+        ["0815", "Glo", "08150 to 08159, +234 815"],
+        ["0816", "MTN", "08160 to 08169, +234 816"],
+        ["0817", "9mobile", "08170 to 08179, +234 817"],
+        ["0818", "9mobile", "08180 to 08189, +234 818"],
+        ["0901", "Airtel", "09010 to 09019, +234 901"],
+        ["0902", "Airtel", "09020 to 09029, +234 902"],
+        ["0903", "MTN", "09030 to 09039, +234 903"],
+        ["0904", "Airtel", "09040 to 09049, +234 904"],
+        ["0905", "Glo", "09050 to 09059, +234 905"],
+        ["0906", "MTN", "09060 to 09069, +234 906"],
+        ["0907", "Airtel", "09070 to 09079, +234 907"],
+        ["0908", "9mobile", "09080 to 09089, +234 908"],
+        ["0909", "9mobile", "09090 to 09099, +234 909"],
+        ["0912", "Airtel", "09120 to 09129, +234 912"],
+        ["0913", "MTN", "09130 to 09139, +234 913"],
+        ["0915", "Glo", "09150 to 09159, +234 915"],
+        ["0916", "MTN", "09160 to 09169, +234 916"],
+      ],
+    },
+    {
+      type: "p",
+      text: "A prefix that isn't on this list, like 0911, may be a newer range or not in use yet. Paste the full number in the checker above, or ask the person which network they're on.",
+    },
     { type: "h2", text: "MTN number prefixes" },
     {
       type: "p",
       text: "MTN is Nigeria's biggest network, so it has the most prefixes: **0703, 0704, 0706, 0803, 0806, 0810, 0813, 0814, 0816, 0903, 0906, 0913, 0916**, plus the five-digit **07025** and **07026**. Those last two, along with 0704, came from Visafone's old customers, who moved to MTN.",
+    },
+    { type: "h3", text: "Old MTN numbers" },
+    {
+      type: "p",
+      text: "The oldest MTN numbers start with **0803**, from when MTN launched in Nigeria in 2001, followed by **0806**. Lines starting with 0703 and 0706 came next, then the 081 and 090 ranges. An 0803 number that has never been ported is almost certainly an MTN line someone has kept for many years.",
     },
     {
       type: "p",
@@ -102,7 +159,7 @@ export const networkPrefixes: Post = {
     },
     {
       type: "p",
-      text: "The 090 and 091 ranges are the next most confusing: **0903, 0906, 0913, 0916** are MTN, **0901, 0902, 0904, 0907, 0912** are Airtel, **0905, 0915** are Glo and **0908, 0909** are 9mobile. When in doubt, paste the number in the checker above.",
+      text: "Is 090 Airtel? Not always. The 090 and 091 ranges are shared by all four networks, and they're the next most confusing: **0903, 0906, 0913, 0916** are MTN, **0901, 0902, 0904, 0907, 0912** are Airtel, **0905, 0915** are Glo and **0908, 0909** are 9mobile. When in doubt, paste the number in the checker above.",
     },
     { type: "h2", text: "A real example" },
     {
@@ -177,6 +234,16 @@ export const networkPrefixes: Post = {
     {
       question: "Which network is 0915?",
       answer: "0915 is a Glo prefix.",
+    },
+    {
+      question: "Is 090 Airtel or MTN?",
+      answer:
+        "Both, depending on the next digit. 0901, 0902, 0904 and 0907 are Airtel; 0903 and 0906 are MTN; 0905 is Glo; 0908 and 0909 are 9mobile.",
+    },
+    {
+      question: "Which network is 07017 or 07039?",
+      answer:
+        "Use the first four digits. 07017 starts with 0701, which is Airtel. 07039 starts with 0703, which is MTN.",
     },
     {
       question: "Can a number change network but keep its prefix?",

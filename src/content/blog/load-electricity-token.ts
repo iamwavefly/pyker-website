@@ -5,13 +5,13 @@ export const loadElectricityToken: Post = {
   title: "How to Load an Electricity Token on Your Prepaid Meter",
   metaTitle: "How to Load Electricity Token on a Prepaid Meter",
   description:
-    "How to load an electricity token on your prepaid meter in Nigeria, step by step, plus a quick fix for every error your meter shows when it rejects a token.",
+    "How to put a token number on your prepaid meter in Nigeria, step by step, including a new meter's first token, plus a fix for every error your meter shows.",
   excerpt:
     "You don pay, token don land. Here's how to load it on your prepaid meter, step by step, and what to do when the meter says no.",
   category: "Bills",
   tags: ["bills"],
   published: "2026-11-11",
-  updated: "2026-11-11",
+  updated: "2026-12-12",
   cover: { kind: "art", src: "/art/bills.webp" },
   body: [
     {
@@ -36,7 +36,7 @@ export const loadElectricityToken: Post = {
       title: "Check the name before you pay",
       text: "Pyker shows the name registered to the meter before you pay. If it isn't yours, stop and check the Meter ID. A token bought for the wrong meter won't load on yours.",
     },
-    { type: "h2", text: "How to load the token, step by step" },
+    { type: "h2", text: "How to put the token number on your meter, step by step" },
     {
       type: "checklist",
       title: "Load your token",
@@ -51,6 +51,31 @@ export const loadElectricityToken: Post = {
     {
       type: "p",
       text: "That's it. Your units are added on top of whatever was left, so you don't lose any credit by loading early. In fact, loading before your units finish means no surprise blackout in the middle of the night.",
+    },
+    { type: "h2", text: "Loading a token on a new meter for the first time" },
+    {
+      type: "p",
+      text: "A newly installed meter loads tokens the same way as any other, but a few things can trip you up the first time. Go through these before you buy:",
+    },
+    {
+      type: "checklist",
+      title: "First token on a new meter",
+      items: [
+        "The meter is installed and switched on, and its screen lights up",
+        "The meter number you buy for matches the one printed on the meter (usually 11 or 13 digits)",
+        "The name Pyker shows for that meter number is yours or your landlord's",
+        "If your DisCo gave you key change tokens (KCT) with the meter, you've entered them first, in order",
+        "You buy a small amount first, so you can confirm the meter accepts it",
+      ],
+    },
+    {
+      type: "p",
+      text: "Then type the 20-digit token and press Enter, exactly as above. If the meter rejects the very first token, check the meter number again. A meter that was just installed may also still need to be activated by your DisCo, so call them with your meter number if it keeps rejecting valid tokens.",
+    },
+    { type: "h2", text: "How to enter a token in a meter box" },
+    {
+      type: "p",
+      text: "Some meters sit in a locked box on the wall or the pole, with only a small window for the screen. If you can't reach the keypad, check whether your meter came with a separate indoor keypad (see split meters below). If it didn't, ask your landlord or DisCo for access to the box. Don't force it open: a damaged seal can be treated as tampering.",
     },
     { type: "h2", text: "Meter on the pole? Split meters explained" },
     {
@@ -138,6 +163,16 @@ export const loadElectricityToken: Post = {
     {
       question: "How many digits is an electricity token?",
       answer: "Prepaid electricity tokens in Nigeria are 20 digits long.",
+    },
+    {
+      question: "How do I load a token on a new prepaid meter for the first time?",
+      answer:
+        "Check that the meter is switched on and that you bought for the meter number printed on it. Enter any key change tokens your DisCo gave you first, then type the 20-digit token and press Enter.",
+    },
+    {
+      question: "How do I put the token number on my meter?",
+      answer:
+        "Clear the screen, type all 20 digits of the token on the meter's keypad, then press Enter (often the # key or a coloured key). Wait for Accept or Success.",
     },
     {
       question: "Can I load the same token twice?",

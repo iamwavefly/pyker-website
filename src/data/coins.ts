@@ -31,7 +31,7 @@ export const COINS: Coin[] = [
     multiNetwork: false,
     intro:
       "Turn your BTC into naira you can spend. Get your own Bitcoin deposit address in the Pyker app, send from any wallet or exchange, and follow it all the way to your wallet.",
-    amounts: [0.0001, 0.0005, 0.001, 0.005, 0.01, 0.05, 0.1, 0.5, 1],
+    amounts: [0.0001, 0.001, 0.005, 0.01, 0.05, 0.1, 0.5, 1, 2, 5, 10, 50, 100],
   },
   {
     id: "tether",
