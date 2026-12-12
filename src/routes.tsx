@@ -31,13 +31,12 @@ import { CALCULATOR, RATES } from "./content/rates";
 import CryptoCalculatorPage from "./pages/CryptoCalculatorPage";
 import { coinRateDescription, coinRateFaq, coinRateTitle } from "./content/coinRates";
 import { CARD } from "./content/card";
-import { SERVICES, serviceFaq, servicePath } from "./content/payFor";
+import { SERVICES, serviceFaq, servicePath, type ServiceCategory } from "./content/payFor";
 import { BILLS } from "./content/bills";
-import { BILL_KINDS, BILL_PROVIDERS, billProviderPath } from "./content/billProviders";
+import { BILL_KINDS, BILL_PROVIDERS, billProviderPath, type BillKind } from "./content/billProviders";
 import BillProviderPage from "./pages/BillProviderPage";
 import { SUPPORT_FAQ } from "./content/support";
-import { shareImagePath, type ShareSpec } from "./seo/shareSpec";
-import { MERCHANT_LOGOS } from "./data/merchantLogos";
+import { shareImagePath, type SharePhoto, type ShareSpec } from "./seo/shareSpec";
 import { appSchema, websiteSchema, articleSchema, breadcrumbSchema, faqSchema, type PageMeta, type SitemapEntry } from "./seo/meta";
 
 export type AppRoute = {
@@ -54,6 +53,42 @@ export type AppRoute = {
 };
 
 const home = { name: "Home", path: "/" };
+
+/** Each guide's share photo shows its topic. */
+const POST_PHOTOS: Record<string, SharePhoto> = {
+  "how-to-avoid-crypto-scams-in-nigeria": "worried",
+  "how-to-convert-bitcoin-to-naira": "bitcoin",
+  "electricity-tariff-bands-nigeria-explained": "bulb",
+  "fund-virtual-dollar-card-with-crypto": "card",
+  "fix-e16-error-gotv-dstv": "tv",
+  "how-to-pay-for-chatgpt-plus-in-nigeria": "online",
+  "how-to-load-electricity-token-on-prepaid-meter": "meter",
+  "how-to-pay-bills-online-in-nigeria": "lagos",
+  "mtn-airtel-glo-9mobile-number-prefixes": "phone",
+  "how-to-sell-usdt-for-naira-in-nigeria": "stablecoin",
+  "how-to-sell-dogecoin-in-nigeria": "dogecoin",
+  "prepaid-vs-postpaid-meter-nigeria": "meter",
+  "virtual-dollar-cards-in-nigeria-explained": "card",
+  "ussd-codes-mtn-airtel-glo-9mobile": "sofa",
+  "usdt-networks-trc20-vs-erc20-vs-bep20": "stablecoin",
+};
+
+const SERVICE_PHOTOS: Record<ServiceCategory, SharePhoto> = {
+  streaming: "tv",
+  gaming: "tv",
+  apps: "sofa",
+  shopping: "card",
+  travel: "card",
+  ads: "online",
+  learning: "online",
+  tools: "online",
+  work: "online",
+};
+
+/** The alternatives pages take turns, so they don't all look alike. */
+const ALTERNATIVE_PHOTOS: SharePhoto[] = ["crypto", "stablecoin", "lagos", "bitcoin", "phone", "calculator"];
+
+const BILL_PHOTOS: Record<BillKind, SharePhoto> = { network: "phone", electricity: "meter", tv: "tv" };
 
 /** A post's share image follows its cover: a card, one coin's rate, or several coins. */
 function postShareVisual(post: (typeof POSTS)[number]): ShareSpec["visual"] {
@@ -144,6 +179,7 @@ const PAGES: AppRoute[] = [
       accent: "calculator",
       subtitle: "Any amount of BTC, USDT, ETH and more, in naira today.",
       visual: { kind: "coins" },
+      photo: "calculator",
     },
   },
   {
@@ -245,8 +281,9 @@ const PAGES: AppRoute[] = [
         visual: {
           kind: "card",
           ...service.card,
-          merchant: MERCHANT_LOGOS[service.name] ? service.name : undefined,
+          merchant: service.name,
         },
+        photo: SERVICE_PHOTOS[service.category],
       },
     }),
   ),
@@ -306,6 +343,7 @@ const PAGES: AppRoute[] = [
         accent: provider.accent,
         subtitle: "Pay in seconds from your Pyker wallet, with cashback.",
         visual: { kind: "bills" },
+        photo: BILL_PHOTOS[provider.kind],
       },
     }),
   ),
@@ -325,6 +363,7 @@ const PAGES: AppRoute[] = [
       title: "Crypto and dollar card guides for Nigerians",
       accent: "guides",
       visual: { kind: "coins" },
+      photo: "lagos",
     },
   },
   ...POSTS.map(
@@ -346,6 +385,8 @@ const PAGES: AppRoute[] = [
         eyebrow: post.category,
         title: post.title,
         visual: postShareVisual(post),
+        photo: POST_PHOTOS[post.slug],
+        plain: post.cover.kind === "art",
       },
     }),
   ),
@@ -369,7 +410,7 @@ const PAGES: AppRoute[] = [
     },
   },
   ...ALTERNATIVES.map(
-    (alt): AppRoute => ({
+    (alt, i): AppRoute => ({
       path: alternativePath(alt),
       element: <AlternativePage alternative={alt} />,
       meta: {
@@ -391,6 +432,7 @@ const PAGES: AppRoute[] = [
         title: `The ${alt.name} alternative for naira`,
         accent: "naira",
         visual: { kind: "coins" },
+        photo: ALTERNATIVE_PHOTOS[i % ALTERNATIVE_PHOTOS.length],
       },
     }),
   ),

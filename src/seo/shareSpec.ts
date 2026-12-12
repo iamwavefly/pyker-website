@@ -9,6 +9,13 @@ export type ShareVisual =
   | { kind: "coins"; ids?: string[] }
   | { kind: "bills" };
 
+/** Topic photos in scripts/share/photos (sources in SOURCES.md). */
+export const SHARE_PHOTOS = [
+  "bitcoin", "ethereum", "dogecoin", "crypto", "stablecoin", "calculator", "card", "online",
+  "meter", "bulb", "tv", "phone", "lagos", "worried", "sofa",
+] as const;
+export type SharePhoto = (typeof SHARE_PHOTOS)[number];
+
 export type ShareSpec = {
   eyebrow: string;
   title: string;
@@ -16,6 +23,10 @@ export type ShareSpec = {
   accent?: string;
   subtitle?: string;
   visual: ShareVisual;
+  /** The photo beside the title. Omit to pick one from the visual. */
+  photo?: SharePhoto;
+  /** Show the photo alone, without the visual over it. */
+  plain?: boolean;
 };
 
 export function shareImagePath(path: string) {

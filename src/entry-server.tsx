@@ -6,7 +6,8 @@ import App from "./App";
 export { ROUTES, metaFor, sitemapEntries } from "./routes";
 export { headTags, safeJson, sitemapXml } from "./seo/meta";
 export { fetchTicker, primeTicker, rateFor } from "./hooks/useMarketTicker";
-export { ShareBackground, ShareImage } from "./seo/share";
+export { ShareImage } from "./seo/share";
+export { SHARE_PHOTOS } from "./seo/shareSpec";
 export { shareImagePath } from "./seo/shareSpec";
 
 /** Renders one page to HTML for the build-time pre-renderer. */

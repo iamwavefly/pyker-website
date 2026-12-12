@@ -13,7 +13,7 @@ const ssrDir = path.join(root, "dist-ssr");
 
 const server = await import(pathToFileURL(path.join(ssrDir, "entry-server.js")).href);
 const { render, ROUTES, metaFor, sitemapEntries, headTags, safeJson, sitemapXml, fetchTicker, primeTicker } = server;
-const { ShareBackground, ShareImage, shareImagePath, rateFor } = server;
+const { ShareImage, SHARE_PHOTOS, shareImagePath, rateFor } = server;
 
 // Bake in today's prices so rate pages are indexed with real numbers. If
 // Pyker's rates are down, pages fall back to market prices.
@@ -72,7 +72,6 @@ const toPng = async (element) =>
 const dataUri = async (file, type) =>
   `data:${type};base64,${(await fs.readFile(path.join(root, file))).toString("base64")}`;
 const assets = {
-  background: `data:image/png;base64,${(await toPng(createElement(ShareBackground))).toString("base64")}`,
   logo: await dataUri("public/art/pyker-logo.png", "image/png"),
   cardLogo: await dataUri("public/cards/pyker-logo-white.png", "image/png"),
   visa: await dataUri("public/cards/visa.svg", "image/svg+xml"),
@@ -83,6 +82,12 @@ const assets = {
         color,
         await dataUri(`scripts/share/card-${color}.png`, "image/png"),
       ]),
+    ),
+  ),
+  contours: await dataUri("scripts/share/contours.png", "image/png"),
+  photos: Object.fromEntries(
+    await Promise.all(
+      SHARE_PHOTOS.map(async (name) => [name, await dataUri(`scripts/share/photos/${name}.jpg`, "image/jpeg")]),
     ),
   ),
 };
