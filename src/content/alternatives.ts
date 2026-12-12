@@ -795,6 +795,72 @@ const morePlatforms: Alternative[] = [
       { label: "Cardtonic website", url: "https://cardtonic.com/" },
     ],
   },
+  {
+    slug: "kraken",
+    summary: "Kraken has no naira. Cash out with Pyker.",
+    name: "Kraken",
+    metaTitle: "Kraken Alternative in Nigeria: Sell Crypto for Naira | Pyker",
+    description:
+      "Kraken doesn't support naira, so you can't withdraw to a Nigerian bank. Send your crypto from Kraken to Pyker and get naira, with the rate shown upfront.",
+    intro:
+      "Kraken is a global exchange for trading crypto, but it has no naira deposits or withdrawals. If you hold crypto on Kraken and want naira in your bank, here's how Pyker fits in.",
+    changed: {
+      title: "Why Nigerians look for a Kraken alternative",
+      paragraphs: [
+        "Kraken's cash deposit options cover currencies like USD, EUR, GBP and AED, but not the naira. There's no Nigerian bank transfer in or out, so you can't sell on Kraken and receive naira.",
+        "Kraken is built for trading: spot markets, margin and futures, and stocks in some regions. If you just want to turn the crypto you hold into naira, Pyker does that one job: send to your own Pyker address, and your wallet is credited once it confirms.",
+      ],
+    },
+    compare: [
+      {
+        label: "What it's built for",
+        pyker: "Selling crypto for naira or dollars, and paying online with a dollar card.",
+        them: "Trading crypto, with advanced order types, margin and futures in some regions.",
+      },
+      {
+        label: "Naira",
+        pyker: "Yes. Sell to your NGN Wallet and withdraw to your bank.",
+        them: "No naira deposits or withdrawals.",
+      },
+      { ...pykerSellRow, them: "Sell on the exchange, then withdraw crypto or a supported currency." },
+      {
+        label: "Fees to check",
+        pyker: "A transparent transaction fee, itemised on every receipt, and no Pyker fee to withdraw naira.",
+        them: "Kraken lists a withdrawal fee and minimum for each coin and network.",
+      },
+    ],
+    switchSteps: [
+      { title: "Get your Pyker address", text: "Verify your account, tap Sell crypto, choose your coin and network, and copy your address." },
+      { title: "Withdraw from Kraken", text: "On Kraken, withdraw that coin to your Pyker address on the same network. Check Kraken's withdrawal fee and minimum first." },
+      { title: "Get naira", text: "Your Pyker wallet is credited once the deposit confirms. Withdraw the naira to your bank." },
+    ],
+    faq: [
+      {
+        question: "Can I withdraw naira from Kraken?",
+        answer:
+          "No. Kraken doesn't support the naira, so there's no Nigerian bank withdrawal. Withdraw your crypto to Pyker and sell it for naira there.",
+      },
+      {
+        question: "Can I use Kraken in Nigeria?",
+        answer:
+          "Nigeria isn't on Kraken's list of prohibited regions, but Kraken offers no naira services. Check Kraken's own pages for what's available to you.",
+      },
+      {
+        question: "Which network should I use to send from Kraken to Pyker?",
+        answer:
+          "Use the network you picked when you generated your Pyker address, for example USDT on TRC20. Sending on a different network can lose your funds.",
+      },
+      {
+        question: "Is Pyker an exchange like Kraken?",
+        answer: "No. Pyker is built for selling crypto and spending online. It doesn't offer trading, margin or futures.",
+      },
+    ],
+    sources: [
+      { label: "Kraken: cash deposit options", url: "https://support.kraken.com/articles/360000381846-cash-deposit-options-fees-minimums-and-processing-times" },
+      { label: "Kraken: where it's licensed and restricted", url: "https://support.kraken.com/articles/360001368823-geographic-restrictions" },
+      { label: "Kraken: crypto withdrawal fees and minimums", url: "https://support.kraken.com/articles/360000767986-cryptocurrency-withdrawal-fees-and-minimums" },
+    ],
+  },
 ];
 
 export const ALTERNATIVES: Alternative[] = [...changedPlatforms, ...activePlatforms, ...morePlatforms];

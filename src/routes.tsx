@@ -54,17 +54,16 @@ export type AppRoute = {
 
 const home = { name: "Home", path: "/" };
 
-const SERVICE_PHOTOS: Record<ServiceCategory, SharePhoto> = {
+const SERVICE_PHOTOS: Partial<Record<ServiceCategory, SharePhoto>> = {
   streaming: "tv",
   gaming: "tv",
   apps: "sofa",
   shopping: "card",
   travel: "card",
-  ads: "online",
-  learning: "online",
-  tools: "online",
-  work: "online",
 };
+
+/** Work, tools, ads and courses take turns, so neighbouring guides differ. */
+const ONLINE_PHOTOS: SharePhoto[] = ["online", "lagos", "card", "sofa"];
 
 /** The alternatives pages take turns, so they don't all look alike. */
 const ALTERNATIVE_PHOTOS: SharePhoto[] = ["crypto", "stablecoin", "lagos", "bitcoin", "phone", "calculator"];
@@ -230,7 +229,7 @@ const PAGES: AppRoute[] = [
     },
   },
   ...SERVICES.map(
-    (service): AppRoute => ({
+    (service, i): AppRoute => ({
       path: servicePath(service),
       element: <PayForPage service={service} />,
       meta: {
@@ -264,7 +263,7 @@ const PAGES: AppRoute[] = [
           ...service.card,
           merchant: service.name,
         },
-        photo: SERVICE_PHOTOS[service.category],
+        photo: SERVICE_PHOTOS[service.category] ?? ONLINE_PHOTOS[i % ONLINE_PHOTOS.length],
       },
     }),
   ),
