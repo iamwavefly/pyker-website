@@ -215,8 +215,8 @@ function CardVisual({ visual, assets }: { visual: Extract<ShareVisual, { kind: "
           style={{
             display: "flex",
             position: "absolute",
-            left: 268,
-            top: 50,
+            left: 322,
+            top: 0,
             width: 104,
             height: 104,
             alignItems: "center",
@@ -234,8 +234,8 @@ function CardVisual({ visual, assets }: { visual: Extract<ShareVisual, { kind: "
           style={{
             display: "flex",
             position: "absolute",
-            left: 230,
-            top: 60,
+            left: 262,
+            top: 8,
             padding: "18px 28px",
             borderRadius: 24,
             background: "#fff",
