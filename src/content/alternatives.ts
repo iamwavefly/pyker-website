@@ -631,53 +631,6 @@ const morePlatforms: Alternative[] = [
     ],
   },
   {
-    slug: "prestmit",
-    summary: "Instant crypto to naira, gift cards soon.",
-    name: "Prestmit",
-    metaTitle: "Prestmit Alternative for Selling Crypto in Nigeria | Pyker",
-    description:
-      "Comparing Prestmit for selling crypto? Pyker focuses on instant crypto to naira: your own address, one upfront rate and free naira withdrawals.",
-    intro:
-      "Prestmit is known for gift cards as well as crypto. Pyker is focused on selling crypto for naira and paying online with a dollar card, with gift card selling coming soon.",
-    changed: {
-      title: "Why people compare Prestmit with other apps",
-      paragraphs: [
-        "Prestmit describes itself as a gift card and crypto platform, where you sell gift cards or crypto and get paid in naira or other currencies.",
-        "If your main need is selling crypto, a focused instant-sell app can be simpler: you send to your own address and your wallet is credited automatically once the deposit confirms. Gift card selling is coming to Pyker soon.",
-      ],
-    },
-    compare: [
-      {
-        label: "What it's built for",
-        pyker: "Selling crypto for naira or dollars, and paying online with a dollar card.",
-        them: "Selling gift cards and crypto for naira and other currencies.",
-      },
-      { label: "Gift cards", pyker: pykerGiftCards, them: "A core part of the platform." },
-      { ...pykerSellRow, them: "Check the Prestmit app for how crypto sales are processed." },
-    ],
-    switchSteps: [
-      { title: "Compare at the same moment", text: "Check the naira you'd receive on each app within the same few minutes, after all fees." },
-      { title: "Get your Pyker address", text: "Verify your account, tap Sell crypto, choose your coin and network, and copy your address." },
-      { title: "Send and cash out", text: "Send your crypto, get credited once it confirms, then withdraw naira to your bank." },
-    ],
-    faq: [
-      giftCardFaq,
-      {
-        question: "Does Pyker have better crypto rates than Prestmit?",
-        answer:
-          "Compare both apps at the same moment and look at the naira that reaches your bank after every fee. On Pyker, every receipt shows the fee and naira withdrawals are free.",
-      },
-      {
-        question: "Which coins can I sell on Pyker?",
-        answer: "Bitcoin, USDT, Ethereum, USDC, Solana and Dogecoin.",
-      },
-    ],
-    sources: [
-      { label: "Prestmit on Google Play", url: "https://play.google.com/store/apps/details?id=com.prestmit" },
-      { label: "Prestmit website", url: "https://prestmit.io/" },
-    ],
-  },
-  {
     slug: "noones",
     summary: "Skip P2P trades with instant sell.",
     name: "NoOnes",

@@ -17,6 +17,11 @@
       "source": "/pay-for",
       "destination": "/virtual-dollar-card",
       "permanent": true
+    },
+    {
+      "source": "/alternatives/prestmit",
+      "destination": "/alternatives",
+      "permanent": true
     }
   ]
 }
